@@ -1,7 +1,7 @@
 # Reverse Client
 
-Kliencki mod (dawniej ReverseVisuals) z visualsami do Minecrafta 1.21.4 (Fabric).
+Modyfikacja kliencka do Minecrafta 1.21.4 (Fabric) z efektami wizualnymi, elementami HUD i kosmetykami. Wcześniejsza nazwa: ReverseVisuals.
 
-**Instalacja:** pobierz plik `.jar` z folderu [update](update) i wrzuć go do folderu `mods`. Menu otwiera się klawiszem **P**.
+**Instalacja:** pobierz najnowszy plik `.jar` z folderu [update](update) i umieść go w folderze `mods`. Menu otwiera klawisz **P**.
 
-Od wersji 1.8.6 mod aktualizuje się sam: pobiera nową wersję w trakcie gry i podmienia plik po jej zamknięciu.
+Mod aktualizuje się automatycznie: nowa wersja jest pobierana w trakcie gry i instalowana po jej zamknięciu.
