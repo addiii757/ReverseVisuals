@@ -1,6 +1,6 @@
 [
+ {"v": "2.8.1", "name": "Angielski i Szafka", "text": "Mod działa po polsku i angielsku. Zakłada też pelerynkę wybraną w Szafce.", "nameEn": "English and Wardrobe", "textEn": "The mod works in Polish and English. It also wears the cape picked in the Wardrobe."},
  {"v": "2.8.0", "name": "Mod na całe 1.21.x", "text": "Jeden plik działa na wersjach gry od 1.21 do 1.21.11.", "nameEn": "Mod for all of 1.21.x", "textEn": "One file works on game versions 1.21 to 1.21.11."},
  {"v": "2.7.1", "name": "Kopia włączona od razu", "text": "Ustawienia same zapisują się online. Powiadomienie mówi o nowym modzie i kliencie.", "nameEn": "Backup on by default", "textEn": "Settings are saved online automatically. One notice covers mod and client updates."},
- {"v": "2.7.0", "name": "Kopia online", "text": "Ustawienia, układ HUD i profile można zapisać na serwerze. Opcja jest w Profilach.", "nameEn": "Online backup", "textEn": "Settings, HUD layout and profiles can be saved on the server. Find it in Profiles."},
- {"v": "2.6.5", "name": "Nowy klawisz menu", "text": "Menu moda otwiera teraz prawy Shift. Klawisz można zmienić w ustawieniach.", "nameEn": "New menu key", "textEn": "Right Shift now opens the mod menu. You can change the key in settings."}
+ {"v": "2.7.0", "name": "Kopia online", "text": "Ustawienia, układ HUD i profile można zapisać na serwerze. Opcja jest w Profilach.", "nameEn": "Online backup", "textEn": "Settings, HUD layout and profiles can be saved on the server. Find it in Profiles."}
 ]
