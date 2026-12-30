@@ -1,7 +1,7 @@
 {
   "app": "reverse-client",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "electron": 45,
-  "size": 261293,
-  "sha256": "73eb8e3644517076042f90b3d91f58281fcb90b468a29a5cce93c622a44af80d"
+  "size": 265628,
+  "sha256": "dea1c9ee17f6a4c9736ad8fe459e232aade1b484f92b1d013be4dc57159b9098"
 }
