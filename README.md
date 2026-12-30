@@ -1,6 +1,6 @@
-# ReverseVisuals
+# ReverseClient
 
-Kliencki mod z visualsami do Minecrafta 1.21.4 (Fabric).
+Kliencki mod (dawniej ReverseVisuals) z visualsami do Minecrafta 1.21.4 (Fabric).
 
 **Instalacja:** pobierz plik `.jar` z folderu [update](update) i wrzuć go do folderu `mods`. Menu otwiera się klawiszem **P**.
 
