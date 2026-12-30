@@ -1,4 +1,4 @@
-# ReverseClient
+# Reverse Client
 
 Kliencki mod (dawniej ReverseVisuals) z visualsami do Minecrafta 1.21.4 (Fabric).
 
