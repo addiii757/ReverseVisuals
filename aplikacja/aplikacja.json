@@ -1,7 +1,11 @@
 {
   "app": "reverse-client",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "electron": 45,
-  "size": 266703,
-  "sha256": "576afca5805c5a08c71479f4958ae6b3193b86c33dd82724cac2c16c75c9fda2"
+  "size": 294015,
+  "sha256": "4c74dbe14c03ed8bcbe288e83ef22a248a0e96367e7199e57661b40979cb4b11",
+  "note": {
+    "pl": "Język angielski i opis nowości na tym pasku.",
+    "en": "English language and release notes on this bar."
+  }
 }
