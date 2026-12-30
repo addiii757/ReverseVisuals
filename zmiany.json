@@ -1,0 +1,5 @@
+[
+ { "v": "2.6.5", "name": "Nowy klawisz menu", "text": "Menu moda otwiera teraz prawy Shift. Klawisz można zmienić w ustawieniach." },
+ { "v": "2.6.4", "name": "Logo na liście graczy", "text": "Logo RC widać pod Tabem przy graczach z modem." },
+ { "v": "2.6.3", "name": "Nazwy modułów", "text": "Krótsze nazwy modułów, bez dopisku HUD." }
+]
