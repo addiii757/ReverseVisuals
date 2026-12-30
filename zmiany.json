@@ -1,6 +1,6 @@
 [
+ {"v": "2.7.1", "name": "Kopia włączona od razu", "text": "Ustawienia same zapisują się online. Powiadomienie mówi o nowym modzie i kliencie.", "nameEn": "Backup on by default", "textEn": "Settings are saved online automatically. One notice covers mod and client updates."},
  {"v": "2.7.0", "name": "Kopia online", "text": "Ustawienia, układ HUD i profile można zapisać na serwerze. Opcja jest w Profilach."},
  {"v": "2.6.5", "name": "Nowy klawisz menu", "text": "Menu moda otwiera teraz prawy Shift. Klawisz można zmienić w ustawieniach."},
- {"v": "2.6.4", "name": "Logo na liście graczy", "text": "Logo RC widać pod Tabem przy graczach z modem."},
- {"v": "2.6.3", "name": "Nazwy modułów", "text": "Krótsze nazwy modułów, bez dopisku HUD."}
+ {"v": "2.6.4", "name": "Logo na liście graczy", "text": "Logo RC widać pod Tabem przy graczach z modem."}
 ]
