@@ -1,11 +1,11 @@
 {
   "app": "reverse-client",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "electron": 45,
-  "size": 1520235,
-  "sha256": "938d7bc742bec0681a985b659d43f40fb28471ab4a5dab3ceaa0e6e734aed17f",
+  "size": 1527093,
+  "sha256": "50594ceb5662eb100686862f0eb8ae47c73f4e0ff0b93f2ecc1050fa590c2d2c",
   "note": {
-    "pl": "Logi gry pokazują się same, tylko gdy Minecraft działa.",
-    "en": "Game logs show up on their own, only while Minecraft is running."
+    "pl": "Logi można schować jednym kliknięciem. Ładniejsza strona po logowaniu.",
+    "en": "Hide logs with one click. A nicer page after signing in."
   }
 }
