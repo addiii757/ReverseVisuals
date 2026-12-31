@@ -1,11 +1,11 @@
 {
   "app": "reverse-client",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "electron": 45,
-  "size": 1517868,
-  "sha256": "0b79b59ac9ca11967e93c0276027ec5b96878231f00504f3763b6ad013d0729f",
+  "size": 1520235,
+  "sha256": "938d7bc742bec0681a985b659d43f40fb28471ab4a5dab3ceaa0e6e734aed17f",
   "note": {
-    "pl": "Dane launchera są teraz w folderze .reverseclient.",
-    "en": "Launcher data now lives in the .reverseclient folder."
+    "pl": "Logi gry pokazują się same, tylko gdy Minecraft działa.",
+    "en": "Game logs show up on their own, only while Minecraft is running."
   }
 }
