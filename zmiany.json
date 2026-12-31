@@ -1,6 +1,6 @@
 [
+ {"v": "2.8.2", "name": "Poprawione napisy", "text": "Prostsze powiadomienie o aktualizacji i nazwa Client Users zamiast Mod Users.", "nameEn": "Text changes", "textEn": "Simpler update notice, and Mod Users is now called Client Users."},
  {"v": "2.8.1", "name": "Angielski i starsze wersje", "text": "Client po polsku i angielsku, pelerynki z Szafki. Działa też na 1.20.x i od 1.19.2.", "nameEn": "English and older versions", "textEn": "Polish and English, capes from the Wardrobe. Also works on 1.20.x and from 1.19.2."},
  {"v": "2.8.0", "name": "Client na całe 1.21.x", "text": "Jeden plik działa na wersjach gry od 1.21 do 1.21.11.", "nameEn": "Client for all of 1.21.x", "textEn": "One file works on game versions 1.21 to 1.21.11."},
- {"v": "2.7.1", "name": "Kopia włączona od razu", "text": "Ustawienia same zapisują się online. Powiadomienie mówi o nowym cliencie i launcherze.", "nameEn": "Backup on by default", "textEn": "Settings are saved online automatically. One notice covers client and launcher updates."},
- {"v": "2.7.0", "name": "Kopia online", "text": "Ustawienia, układ HUD i profile można zapisać na serwerze. Opcja jest w Profilach.", "nameEn": "Online backup", "textEn": "Settings, HUD layout and profiles can be saved on the server. Find it in Profiles."}
+ {"v": "2.7.1", "name": "Kopia włączona od razu", "text": "Ustawienia same zapisują się online. Powiadomienie mówi o nowym cliencie i launcherze.", "nameEn": "Backup on by default", "textEn": "Settings are saved online automatically. One notice covers client and launcher updates."}
 ]
