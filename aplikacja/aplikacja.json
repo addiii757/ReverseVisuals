@@ -1,11 +1,11 @@
 {
   "app": "reverse-client",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "electron": 45,
-  "size": 1514561,
-  "sha256": "8f80494697937ed49b0ec43a067cef7e23f350b12a686b80fa35972d7d9444de",
+  "size": 1517314,
+  "sha256": "d5ebe3e7bc6809cdf8d2def84766a7f649831ff3ffc4ddc73e86ae838f994776",
   "note": {
-    "pl": "Pomoc po crashu i logi gry na żywo w launcherze.",
-    "en": "Crash help and live game logs in the launcher."
+    "pl": "Dane launchera są teraz w folderze .reverseclient.",
+    "en": "Launcher data now lives in the .reverseclient folder."
   }
 }
