@@ -1,9 +1,9 @@
 {
   "app": "reverse-client",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "electron": 45,
-  "size": 1517314,
-  "sha256": "d5ebe3e7bc6809cdf8d2def84766a7f649831ff3ffc4ddc73e86ae838f994776",
+  "size": 1517868,
+  "sha256": "0b79b59ac9ca11967e93c0276027ec5b96878231f00504f3763b6ad013d0729f",
   "note": {
     "pl": "Dane launchera są teraz w folderze .reverseclient.",
     "en": "Launcher data now lives in the .reverseclient folder."
