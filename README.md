@@ -1,11 +1,17 @@
 # Reverse Client
 
-Modyfikacja kliencka do Minecrafta 1.21–1.21.11 (Fabric) z efektami wizualnymi, elementami HUD i kosmetykami. Wcześniejsza nazwa: ReverseVisuals.
+Client do Minecrafta 1.19.2–1.19.4, 1.20–1.20.6 i 1.21–1.21.11 (Fabric) z efektami wizualnymi, elementami HUD i kosmetykami. Wcześniejsza nazwa: ReverseVisuals.
 
-**Instalacja:** pobierz najnowszy plik `.jar` z folderu [update](update) (jeden plik działa na wszystkich tych wersjach, mimo „1.21.4” w nazwie) i umieść go w folderze `mods`. Menu otwiera **prawy Shift**.
+**Instalacja:** pobierz z folderu [update](update) plik dla swojej wersji gry i umieść go w folderze `mods`. Menu otwiera **prawy Shift**.
 
-**Język:** polski albo angielski, do wyboru w ustawieniach moda lub aplikacji.
+| Wersja gry | Końcówka nazwy pliku |
+| --- | --- |
+| 1.21–1.21.11 | `mc1.21.4.jar` |
+| 1.20–1.20.6 | `mc1.20.1.jar` |
+| 1.19.2–1.19.4 | `mc1.19.2.jar` |
 
-**Kopia online:** gdy zmienisz ustawienia, mod zapisuje ich zaszyfrowaną kopię na serwerze. Klucz do niej jest w menu, w zakładce Profile. Tam też można kopię wyłączyć, co usuwa ją z serwera. Makra i konta nie są wysyłane.
+**Język:** polski albo angielski, do wyboru w ustawieniach w grze lub w launcherze.
 
-Mod aktualizuje się automatycznie: nowa wersja jest pobierana w trakcie gry i instalowana po jej zamknięciu.
+**Kopia online:** gdy zmienisz ustawienia, client zapisuje ich zaszyfrowaną kopię na serwerze. Klucz do niej jest w menu, w zakładce Profile. Tam też można kopię wyłączyć, co usuwa ją z serwera. Makra i konta nie są wysyłane.
+
+Client aktualizuje się automatycznie: nowa wersja jest pobierana w trakcie gry i instalowana po jej zamknięciu.
