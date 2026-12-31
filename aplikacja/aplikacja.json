@@ -1,11 +1,11 @@
 {
   "app": "reverse-client",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "electron": 45,
-  "size": 1527093,
-  "sha256": "50594ceb5662eb100686862f0eb8ae47c73f4e0ff0b93f2ecc1050fa590c2d2c",
+  "size": 1530592,
+  "sha256": "73159368a4c8db6ab2323989dd3ad65d92981a6a16bb763c83b86f49acc6a7ab",
   "note": {
-    "pl": "Logi można schować jednym kliknięciem. Ładniejsza strona po logowaniu.",
-    "en": "Hide logs with one click. A nicer page after signing in."
+    "pl": "Tła na ekranie startowym się ruszają, a client aktualizuje się sam.",
+    "en": "Start screen backgrounds now move, and the client updates itself."
   }
 }
