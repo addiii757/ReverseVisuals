@@ -1,6 +1,6 @@
 [
+ {"v": "2.9.1", "name": "Współrzędne Netheru", "text": "Info pokazuje w nawiasie, gdzie wyjdziesz po drugiej stronie portalu.", "nameEn": "Nether coordinates", "textEn": "Info shows in brackets where you come out on the other side of a portal."},
  {"v": "2.9.0", "name": "Waypointy i hitboxy", "text": "Do tego Low Fire, Low Shield, ostrzeżenie o zbroi i adres serwera na ekranie.", "nameEn": "Waypoints and hitboxes", "textEn": "Plus Low Fire, Low Shield, an armor warning and the server address on screen."},
  {"v": "2.8.2", "name": "Poprawione napisy", "text": "Prostsze powiadomienie o aktualizacji i nazwa Client Users zamiast Mod Users.", "nameEn": "Text changes", "textEn": "Simpler update notice, and Mod Users is now called Client Users."},
- {"v": "2.8.1", "name": "Angielski i starsze wersje", "text": "Client po polsku i angielsku, pelerynki z Szafki. Działa też na 1.20.x i od 1.19.2.", "nameEn": "English and older versions", "textEn": "Polish and English, capes from the Wardrobe. Also works on 1.20.x and from 1.19.2."},
- {"v": "2.8.0", "name": "Client na całe 1.21.x", "text": "Jeden plik działa na wersjach gry od 1.21 do 1.21.11.", "nameEn": "Client for all of 1.21.x", "textEn": "One file works on game versions 1.21 to 1.21.11."}
+ {"v": "2.8.1", "name": "Angielski i starsze wersje", "text": "Client po polsku i angielsku, pelerynki z Szafki. Działa też na 1.20.x i od 1.19.2.", "nameEn": "English and older versions", "textEn": "Polish and English, capes from the Wardrobe. Also works on 1.20.x and from 1.19.2."}
 ]
