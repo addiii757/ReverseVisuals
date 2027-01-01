@@ -1,17 +1,17 @@
 {
-  "version": "2.10.1",
-  "file": "ReverseVisuals-2.10.1-mc1.21.4.jar",
-  "sha256": "de171df3e18441be920817e500e08760ef2564eb3eb48fb5752a5410440953a3",
+  "version": "2.10.2",
+  "file": "ReverseVisuals-2.10.2-mc1.21.4.jar",
+  "sha256": "28cf7c96dce78b950888823a6a83712ba21326779de89daa1838ea396deb4e20",
   "games": ["1.21", "1.21.1", "1.21.2", "1.21.3", "1.21.4", "1.21.5", "1.21.6", "1.21.7", "1.21.8", "1.21.9", "1.21.10", "1.21.11"],
   "more": [
-  { "file": "ReverseVisuals-2.10.1-mc1.20.1.jar",
-  "sha256": "723b67b0a90ea45d98c26e8add8ffd1d8bf69599c9e2ca5bee882b8f544f8d01",
+  { "file": "ReverseVisuals-2.10.2-mc1.20.1.jar",
+  "sha256": "ebc9e52ba7f9dac058f54a27b7499b9655e0e86ae6e46aca085dff0914b6db78",
   "games": ["1.20", "1.20.1", "1.20.2", "1.20.3", "1.20.4", "1.20.5", "1.20.6"] },
-  { "file": "ReverseVisuals-2.10.1-mc1.19.2.jar",
-  "sha256": "21b2cf975f39dca212e53f46c1517ca8fb40c2500750ff487dc5c3072ca27735",
+  { "file": "ReverseVisuals-2.10.2-mc1.19.2.jar",
+  "sha256": "33531d391d8fcf3975e3aa9b34ceffa3a02d0d697411b73ba04f07c2cbb863c0",
   "games": ["1.19.2", "1.19.3", "1.19.4"] },
-  { "file": "ReverseVisuals-2.10.1-mc26.1.jar",
-  "sha256": "c8d984cb97fe0f805d659b487fd4264a0913a9f8c2e303c432479e1bd0b2fb4f",
+  { "file": "ReverseVisuals-2.10.2-mc26.1.jar",
+  "sha256": "39654d9cdeac32701aead25e50577fb54e1f2a7dd4958d8001f173687a0cdb1e",
   "games": ["26.1", "26.1.1", "26.1.2", "26.2", "26.3", "26.4", "26.4.1"] }
   ]
 }
