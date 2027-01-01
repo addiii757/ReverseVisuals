@@ -1,11 +1,11 @@
 {
   "app": "reverse-client",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "electron": 45,
-  "size": 1530592,
-  "sha256": "73159368a4c8db6ab2323989dd3ad65d92981a6a16bb763c83b86f49acc6a7ab",
+  "size": 367966,
+  "sha256": "e76cabc0557f7f4ab091e8c08864b569dce5d9b4f419584c6782c97c544255c5",
   "note": {
-    "pl": "Tła na ekranie startowym się ruszają, a client aktualizuje się sam.",
-    "en": "Start screen backgrounds now move, and the client updates itself."
+    "pl": "W Szafce są już tylko pelerynki z konta Microsoft. Pelerynki clienta wybierasz w grze.",
+    "en": "The Wardrobe now shows only Microsoft account capes. Pick client capes in the game."
   }
 }
